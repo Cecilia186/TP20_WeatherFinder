@@ -129,16 +129,18 @@ Aplikasi ini menggunakan Open-Meteo API untuk mendapatkan data lokasi dan inform
 
 
 Screenshot aplikasi akan ditambahkan di bagian ini:
+<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/764ebd24-3180-459f-b640-544076e28127" />
+<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/aa954ba2-275d-4d2b-b397-334f3885cde8" />
+<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/19f3e572-8580-449d-a3c9-0cbecee5668a" />
+<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/3008791c-2de3-40cf-99de-3074e69c1ec3" />
+<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/0455bd8b-8d97-4f4f-bcdd-2b316761f7e9" />
 
 
 
-\- Empty State
 
-\- Loading State
 
-\- Success State
 
-\- Error State
+
 
 
 
@@ -146,7 +148,7 @@ Screenshot aplikasi akan ditambahkan di bagian ini:
 
 
 
-Link Expo Snack: (Tambahkan link Expo Snack di sini)
+Link Expo Snack: (https://snack.expo.dev/@cecilia186/weatherfinder-ap26)
 
 
 
